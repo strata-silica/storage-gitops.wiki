@@ -107,3 +107,16 @@ Latest completed Action: failure at 2026-11-14T08:59:58Z; release readback unava
 - Source run: `43578378739` (attempt 1)
 - Dedupe key: `strata-silica/storage-gitops:43578378739:1`
 
+## 2026-11-15T10:43:30+00:00 · strata-silica/storage-gitops
+
+<!-- reconcile:strata-silica/storage-gitops:43699449394:1 -->
+
+Latest completed Action: failure at 2026-11-15T09:29:13Z; release readback unavailable. Evidence: https://github.com/strata-silica/storage-gitops/actions/runs/43699449394. Inspection: https://github.com/re8ch/service-backend/actions/runs/43705408714.
+
+- Source: `strata-silica/storage-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `f9e947de46e6e6c9246f2fabcd9a1ebff0f09e34`
+- Source run: `43699449394` (attempt 1)
+- Dedupe key: `strata-silica/storage-gitops:43699449394:1`
+
