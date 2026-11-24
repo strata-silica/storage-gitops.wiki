@@ -246,3 +246,16 @@ Latest completed Action: success at 2026-11-23T10:49:00Z; release evidence: Heal
 - Source run: `45159366381` (attempt 1)
 - Dedupe key: `strata-silica/storage-gitops:45159366381:1`
 
+## 2026-11-24T15:46:30+00:00 · strata-silica/storage-gitops
+
+<!-- reconcile:strata-silica/storage-gitops:45394346794:1 -->
+
+Latest completed Action: failure at 2026-11-24T12:32:49Z; release readback unavailable. Evidence: https://github.com/strata-silica/storage-gitops/actions/runs/45394346794. Inspection: https://github.com/re8ch/service-backend/actions/runs/45429266893.
+
+- Source: `strata-silica/storage-gitops`
+- State: `Failed`
+- Action: `Observe Only`
+- Revision: `0536dd952f3ffc41348c57920ef6cb4d6bb9a346`
+- Source run: `45394346794` (attempt 1)
+- Dedupe key: `strata-silica/storage-gitops:45394346794:1`
+
