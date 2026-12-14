@@ -1,16 +1,16 @@
 **English**
 
 - [Home](Home)
-- [GitOps apply flow](GitOps-Apply)
+- [GitOps apply flow](GitOps-apply-flow)
 - [Release and health](Release-and-health)
 - [Runtime context](Runtime-Context)
-- [Using Discussions](Discussions-Guide)
+- [Using Discussions](Using-Discussions)
 
 **简体中文**
 
-- [首页](Home-zh-CN)
-- [GitOps apply 流程](GitOps-Apply-zh-CN)
-- [如何使用 Discussions](Discussions-Guide-zh-CN)
+- [首页](首页)
+- [GitOps apply 流程](GitOps-apply-流程)
+- [如何使用 Discussions](如何使用-Discussions)
 
 **Reconcile journal**
 
