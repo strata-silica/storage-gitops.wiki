@@ -16,3 +16,5 @@
 
 - [2026-12](GitOps-Reconcile-Journal-2026-12)
 - [2026-11](GitOps-Reconcile-Journal-2026-11)
+
+- [Harbor HOT CHECK · 2026-12-16](Harbor-Hot-Check-2026-12-16)

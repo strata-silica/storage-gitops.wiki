@@ -16,3 +16,5 @@ This Wiki is the narrative layer for Storage GitOps: reconcile journals, release
 - Failures are tracked as Issues and surfaced in the operations Project.
 - Git and Kubernetes remain the desired-state and runtime authorities.
 - Never paste credentials, endpoints, tenant payloads or raw logs here.
+
+- [Harbor HOT CHECK · 2026-12-16](Harbor-Hot-Check-2026-12-16)
