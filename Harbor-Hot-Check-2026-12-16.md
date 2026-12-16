@@ -11,7 +11,19 @@
 | 项目管理员 | 创建机器人、设置凭据、停用并验证拉取被拒。 |
 | 构建机器人 | 查询制品、推送、拉取、扫描漏洞及下载已有 SPDX 报告通过。多架构镜像按子镜像报告摘要下载。 |
 
-## 下一轮机器人验收
+## 追加实测 · build-tools 项目机器人
+
+[PR #192](https://github.com/strata-silica/storage-gitops/pull/192) 新增显式选择的 `build-tools`。在临时私有项目内，[生产运行](https://github.com/strata-silica/storage-gitops/actions/runs/49687178143) 记录了以下结果。首轮运维清理中断，工作流整体失败，后续[清理已确认](https://github.com/strata-silica/storage-gitops/actions/runs/49688090249)。[第二轮独立复测](https://github.com/strata-silica/storage-gitops/actions/runs/49688229411) 三项全部通过，临时机器人和项目清理后均回读 404，工作流成功。
+
+| 机器人操作 | 实测结果 |
+|---|---|
+| SBOM | 发起生成 202，轮询至 Success 并验证报告摘要格式。此轮使用单平台合成镜像。 |
+| 镜像 Tag | 新增别名 201，回读摘要一致，删除 200，别名回读 404，原制品仍可读取。 |
+| 项目日志 | 与 Harbor 2.15.1 项目页面一致的 `auditlog-exts` 返回 200，共 11 条记录，匹配到当前机器人及仓库。 |
+
+选用该方案时，项目管理员需为新机器人配置相同方案的独立凭据接收位置。额外权限包括项目内 SBOM 生成与读取、Tag 增删及列举、项目日志列举。可删除项目内其他 Tag，适合受信任的发布任务。没有授予制品删除或全局审计。现有 `build-push` 和已发放的机器人不自动升级。
+
+## 原始基线 · 现有构建机器人
 
 | 能力 | 本轮结果 | 通过条件 |
 |---|---|---|
