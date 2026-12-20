@@ -18,3 +18,5 @@
 - [2026-11](GitOps-Reconcile-Journal-2026-11)
 
 - [Harbor HOT CHECK · 2026-12-16](Harbor-Hot-Check-2026-12-16)
+
+- [Strata 服务目录与文件验收](Strata-Catalog-Acceptance)
