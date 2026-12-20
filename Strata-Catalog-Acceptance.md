@@ -26,3 +26,9 @@
 ## 2026-12-20 客户实测
 
 [Harbor 回执](https://github.com/strata-silica/storage-gitops/actions/runs/50570992550)覆盖 133 字节 OCI 配置及清单，未覆盖普通文件层。静态文件与 S3 缺少可用的授权目标，尚未上传。1 GiB RBD 请求预检通过后，平台重新校验自动生成的存储类字段时失败，未生成 PVC。取消的期望状态已写入，释放未确认。详见[客户验收记录](https://github.com/strata-silica/storage-gitops/issues/148#issuecomment-7879140349)和[平台复现记录](https://github.com/re8ch/service-backend/issues/4281#issuecomment-7879139845)。
+
+## 跨存储复验样本
+
+[下载合成文本](https://raw.githubusercontent.com/wiki/strata-silica/storage-gitops/fixtures/strata-148-v1.txt) · 48128 字节 · SHA-256 `7a547a4c764a84f08cf8193500f6bcfd1622cad041bf8c4636270cc58837e654`
+
+可用同一文件比较 Git、静态文件、对象存储和新磁盘的读回结果。此样本托管在 Wiki Git，不代表其他存储路径已通过。
