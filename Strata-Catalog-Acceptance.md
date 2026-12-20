@@ -22,3 +22,7 @@
 - **仓库**　[Harbor 验收运行](https://github.com/strata-silica/storage-gitops/actions/runs/50570992550) 已通过，涵盖 OCI 配置和清单推拉、字节校验、匿名拒绝、漏洞报告、SBOM 和签名。测试制品留存。详见[工作流回执](https://github.com/strata-silica/storage-gitops/actions/runs/50570992550/artifacts/17343064047)。
 
 最新实测和未通过项记录在 [#148](https://github.com/strata-silica/storage-gitops/issues/148)。仅分享合成数据摘要和脱敏结论。
+
+## 2026-12-20 客户实测
+
+[Harbor 回执](https://github.com/strata-silica/storage-gitops/actions/runs/50570992550)覆盖 133 字节 OCI 配置及清单，未覆盖普通文件层。静态文件与 S3 缺少可用的授权目标，尚未上传。1 GiB RBD 请求预检通过后，平台重新校验自动生成的存储类字段时失败，未生成 PVC。取消的期望状态已写入，释放未确认。详见[客户验收记录](https://github.com/strata-silica/storage-gitops/issues/148#issuecomment-7879140349)和[平台复现记录](https://github.com/re8ch/service-backend/issues/4281#issuecomment-7879139845)。
