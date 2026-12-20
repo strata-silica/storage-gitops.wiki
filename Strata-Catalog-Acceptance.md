@@ -25,7 +25,9 @@
 
 ## 2026-12-20 客户实测
 
-[Harbor 回执](https://github.com/strata-silica/storage-gitops/actions/runs/50570992550)覆盖 133 字节 OCI 配置及清单，未覆盖普通文件层。静态文件与 S3 缺少可用的授权目标，尚未上传。1 GiB RBD 请求预检通过后，平台重新校验自动生成的存储类字段时失败，未生成 PVC。取消的期望状态已写入，释放未确认。详见[客户验收记录](https://github.com/strata-silica/storage-gitops/issues/148#issuecomment-7879140349)和[平台复现记录](https://github.com/re8ch/service-backend/issues/4281#issuecomment-7879139845)。
+[Harbor 回执](https://github.com/strata-silica/storage-gitops/actions/runs/50570992550)覆盖 133 字节 OCI 配置及清单。下方合成文本已通过 Wiki Git 静态下载、[云盘 HTTP](https://github.com/strata-silica/storage-gitops/issues/148#issuecomment-7886633690) 和 [Rclone](https://github.com/strata-silica/storage-gitops/issues/148#issuecomment-7886583779) 读回校验。云盘测试副本已清理，静态样本保留。
+
+[平台修复](https://github.com/re8ch/service-backend/pull/5474)上线后，原失败申请已释放。新申请已生成 1 GiB PVC，等待首个消费者。独立的主机侧机械盘卷已完成写入、卸载、重挂和摘要比对。租户 PVC 仍需单独验收。[S3 部署](https://github.com/strata-silica/storage-gitops/actions/runs/50624000594) 缺少目标绑定，尚无成功上传或恢复证据。
 
 ## 跨存储复验样本
 
