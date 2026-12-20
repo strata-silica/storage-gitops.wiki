@@ -5,6 +5,7 @@
 - [Release and health](Release-and-health)
 - [Runtime context](Runtime-Context)
 - [Using Discussions](Using-Discussions)
+- [Agent context sources](Agent-context-sources)
 
 **简体中文**
 
