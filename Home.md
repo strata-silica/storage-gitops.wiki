@@ -8,6 +8,8 @@ This Wiki is the narrative layer for Storage GitOps: reconcile journals, release
 - [Release and health](Release-and-health)
 - [Runtime context](Runtime-Context)
 - [Using Discussions](Using-Discussions)
+- [Strata Catalog and file acceptance](Strata-Catalog-Acceptance) (Chinese)
+- [Agent context sources](Agent-context-sources)
 - GitOps reconcile journal: [2026-12](GitOps-Reconcile-Journal-2026-12) · [2026-11](GitOps-Reconcile-Journal-2026-11)
 
 ## Conventions
