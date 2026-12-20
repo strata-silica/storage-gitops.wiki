@@ -27,10 +27,17 @@
 
 [Harbor 回执](https://github.com/strata-silica/storage-gitops/actions/runs/50570992550)覆盖 133 字节 OCI 配置及清单。下方合成文本已通过 Wiki Git 静态下载、[云盘 HTTP](https://github.com/strata-silica/storage-gitops/issues/148#issuecomment-7886633690) 和 [Rclone](https://github.com/strata-silica/storage-gitops/issues/148#issuecomment-7886583779) 读回校验。云盘测试副本已清理，静态样本保留。
 
-[平台修复](https://github.com/re8ch/service-backend/pull/5474)上线后，原失败申请已释放。新申请已生成 1 GiB PVC，等待首个消费者。独立的主机侧机械盘卷已完成写入、卸载、重挂和摘要比对。租户 PVC 仍需单独验收。[S3 部署](https://github.com/strata-silica/storage-gitops/actions/runs/50624000594) 缺少目标绑定，尚无成功上传或恢复证据。
+[平台修复](https://github.com/re8ch/service-backend/pull/5474)上线后，原失败申请已释放。新申请的 1 GiB PVC 已由首个消费者触发分配，卷已绑定，申请状态 Ready。独立的主机侧机械盘卷已完成写入、卸载、重挂和摘要比对。租户 Job 和 Deployment 均已创建 Pod，但私有仓库缺少只读拉取绑定，容器未启动。卷内写入、只读重挂和恢复仍待验收。[S3 部署](https://github.com/strata-silica/storage-gitops/actions/runs/50624000594) 缺少目标绑定，尚无成功上传或恢复证据。
 
 ## 跨存储复验样本
 
 [下载合成文本](https://raw.githubusercontent.com/wiki/strata-silica/storage-gitops/fixtures/strata-148-v1.txt) · 48128 字节 · SHA-256 `7a547a4c764a84f08cf8193500f6bcfd1622cad041bf8c4636270cc58837e654`
 
 可用同一文件比较 Git、静态文件、对象存储和新磁盘的读回结果。此样本托管在 Wiki Git，不代表其他存储路径已通过。
+
+
+## 协议与证据
+
+[离线验收工具](https://github.com/strata-silica/storage-gitops/pull/210) 分开检查 S3、OCI、CephFS、Rclone 的签封记录、CSI 实验室恢复报告及 HTTP PUT/GET 定义。云盘 HTTP 实测另见上方客户记录。缺少真实消费者回执时，保留待验状态。尚未确认 WebDAV 实现。
+
+[分层盘点](https://github.com/strata-silica/storage-gitops/issues/207)按物理来源去重，避免把池、卷与文件系统重复累计。可重建缓存优先放机械盘，启动盘、关键恢复数据和唯一备份单独保护。
