@@ -21,3 +21,5 @@
 - [Harbor HOT CHECK · 2026-12-16](Harbor-Hot-Check-2026-12-16)
 
 - [Strata 服务目录与文件验收](Strata-Catalog-Acceptance)
+
+- [[Catalog OpenAPI 服务发布与调用|Catalog-OpenAPI]]

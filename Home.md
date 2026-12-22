@@ -20,3 +20,5 @@ This Wiki is the narrative layer for Storage GitOps: reconcile journals, release
 - Never paste credentials, endpoints, tenant payloads or raw logs here.
 
 - [Harbor HOT CHECK · 2026-12-16](Harbor-Hot-Check-2026-12-16)
+
+- [[Catalog OpenAPI 服务发布与调用|Catalog-OpenAPI]]
